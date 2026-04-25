@@ -19,7 +19,7 @@ I am Computer Science student at LaGuardia Community College. I have created thi
 ## 📫 How to reach me
 
 - Email: htetnaymin2007@gmail.com
-- LinkedIn: [<Htet Nay Min>](https://www.linkedin.com/in/htet-nay-min/)
+- LinkedIn: https://www.linkedin.com/in/htet-nay-min/
 
 ## ⚡ A little more about me
 
